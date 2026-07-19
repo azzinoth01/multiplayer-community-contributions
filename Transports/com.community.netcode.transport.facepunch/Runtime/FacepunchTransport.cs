@@ -42,7 +42,9 @@ namespace Netcode.Transports.Facepunch
             public SocketConnection connection;
         }
 
-
+        void Awake() {
+            Initialize();
+        }
 
         protected override void OnEarlyUpdate() {
             SteamClient.RunCallbacks();
